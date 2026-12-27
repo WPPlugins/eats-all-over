@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "eats-all-over/button",
+	"title": "Order button",
+	"category": "widgets",
+	"description": "A button that opens your shop to order online.",
+	"keywords": [ "order", "food", "delivery", "eats all over" ],
+	"textdomain": "eats-all-over",
+	"attributes": {
+		"text": { "type": "string", "default": "" },
+		"side": { "type": "string", "default": "left" }
+	},
+	"supports": { "html": false, "spacing": { "margin": true } },
+	"editorScript": "eatsallover-blocks",
+	"editorStyle": "eatsallover-editor"
+}

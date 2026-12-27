@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "eats-all-over/menu",
+	"title": "Shop menu",
+	"category": "widgets",
+	"description": "Your whole Eats All Over menu, always up to date.",
+	"keywords": [ "menu", "food", "restaurant", "eats all over" ],
+	"textdomain": "eats-all-over",
+	"supports": { "html": false, "multiple": false, "align": [ "wide", "full" ], "spacing": { "margin": true } },
+	"editorScript": "eatsallover-blocks",
+	"editorStyle": "eatsallover-editor"
+}

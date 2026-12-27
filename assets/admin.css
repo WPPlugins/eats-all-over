@@ -1,0 +1,52 @@
+@font-face {
+	font-family: "Crete Round";
+	font-display: swap;
+	src: url("fonts/crete-round-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4;
+}
+@font-face {
+	font-family: "Crete Round";
+	font-display: swap;
+	src: url("fonts/crete-round-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122;
+}
+.eatsallover { --ink: #1a1714; --paper: #f6f4f0; --line: #e4dfd8; --muted: #5f5a54; --mustard: #ffc53d; max-width: 1040px; color: var(--ink); font-size: 14px; }
+.eatsallover p { font-size: 14px; line-height: 1.5; margin: 0 0 16px; }
+.eatsallover-head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 12px 0 20px; }
+.eatsallover .eatsallover-head h1 { flex: 1; padding: 0; font: 400 30px/1.1 "Crete Round", Georgia, serif; color: var(--ink); }
+.eatsallover-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; align-items: start; }
+.eatsallover-card { box-sizing: border-box; padding: 24px; border: 2px solid var(--ink); border-radius: 16px; background: #fff; }
+.eatsallover-card.is-accent { background: var(--mustard); }
+.eatsallover-card h2 { margin: 0 0 12px; font: 400 21px/1.2 "Crete Round", Georgia, serif; color: var(--ink); }
+.eatsallover-card > :last-child, .eatsallover-card form > :last-child { margin-bottom: 0; }
+.eatsallover-shop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.eatsallover-shop h2 { margin-bottom: 4px; }
+.eatsallover-card a:not(.eatsallover-btn) { color: var(--ink); font-weight: 600; }
+.eatsallover p.eatsallover-small { font-size: 13px; }
+.eatsallover-card:not(.is-accent) .eatsallover-small { color: var(--muted); }
+.eatsallover-btn { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; padding: 8px 18px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; color: var(--ink); font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.2; text-decoration: none; cursor: pointer; }
+.eatsallover-btn:hover, .eatsallover-btn.is-primary { background: var(--ink); color: #fff; }
+.eatsallover-btn.is-primary:hover { background: var(--mustard); color: var(--ink); }
+.is-accent .eatsallover-btn.is-primary:hover { background: #fff; }
+.eatsallover-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; box-shadow: none; }
+.eatsallover-line { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.eatsallover-line input { flex: 1 1 200px; }
+.eatsallover-card label { display: block; margin-bottom: 6px; font-weight: 600; }
+.eatsallover-card input[type="text"], .eatsallover-card select { width: 100%; max-width: none; min-height: 44px; margin: 0; padding: 0 12px; border: 1px solid #8a847d; border-radius: 10px; color: var(--ink); font-size: 16px; }
+.eatsallover-card .eatsallover-line input[type="text"] { width: auto; }
+.eatsallover-card select { padding-right: 28px; }
+.eatsallover-card input[type="text"]:focus, .eatsallover-card select:focus { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.eatsallover-card input[type="color"] { width: 100%; min-height: 44px; padding: 4px; border: 1px solid #8a847d; border-radius: 10px; background: #fff; cursor: pointer; }
+.eatsallover-card .eatsallover-check { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 0; }
+.eatsallover-check input { margin: 0; }
+.eatsallover-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.eatsallover-preview { display: flex; align-items: flex-end; min-height: 120px; box-sizing: border-box; margin: 6px 0 18px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.eatsallover-preview.is-right { justify-content: flex-end; }
+.eatsallover-card details { margin-top: 8px; }
+.eatsallover-card summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
+.eatsallover-card code { display: inline-block; padding: 6px 10px; border-radius: 8px; background: var(--paper); font-size: 13px; user-select: all; }
+@media (max-width: 600px) {
+	.eatsallover-card { padding: 18px; }
+	.eatsallover-grid { grid-template-columns: 1fr 1fr; }
+	.eatsallover-grid > :first-child { grid-column: 1 / -1; }
+}

@@ -1,0 +1,41 @@
+/* The class is repeated so the theme's link styles do not win. */
+.eatsallover-button.eatsallover-button.eatsallover-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	box-sizing: border-box;
+	padding: 12px 24px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--eatsallover-bg, #1a1714);
+	color: var(--eatsallover-text, #fff);
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+}
+a.eatsallover-button.eatsallover-button.eatsallover-button:hover {
+	color: var(--eatsallover-text, #fff);
+	filter: brightness(1.1);
+}
+a.eatsallover-button.eatsallover-button.eatsallover-button:focus-visible {
+	outline: 3px solid var(--eatsallover-bg, #1a1714);
+	outline-offset: 3px;
+}
+.eatsallover-button.eatsallover-floating.eatsallover-floating {
+	position: fixed;
+	bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+	z-index: 99990;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, .22);
+}
+.eatsallover-floating.is-right { right: 20px; }
+.eatsallover-floating.is-left { left: 20px; }
+@media print { .eatsallover-floating { display: none !important; } }
+iframe.eatsallover-menu {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: 640px;
+	border: 0;
+}
